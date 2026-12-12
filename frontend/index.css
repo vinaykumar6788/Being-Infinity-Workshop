@@ -2,9 +2,9 @@ h1{
     color : blue;
 }
 body{
-    background-color : pale yellow;
+    background-color : lightgoldenrodyellow;
 }
-.card{ background-color : pale yellow;
+.card{ background-color : white;
     border-style : solid;
     border-width : 2px;
     border-color : black;
